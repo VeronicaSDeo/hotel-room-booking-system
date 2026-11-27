@@ -1,3 +1,2 @@
-# Hotel Room Booking System 
-Hotel management module 
-Room booking module 
+# Hotel Room Booking System
+Room booking module - Feature Version
